@@ -4,13 +4,6 @@
 Final Year B.Tech CSE Student | St. Thomas' College of Engineering & Technology, Kolkata
 </h3>
 
-<p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&duration=3500&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Final+Year+CSE+Student;Aspiring+Software+Engineer;Web+Developer;AI+Enthusiast;Always+Learning+New+Things" />
-</p>
-
----
-
-<img align="right" alt="Coding" width="380" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif">
 
 ## 👨‍💻 About Me
 
@@ -42,15 +35,7 @@ Final Year B.Tech CSE Student | St. Thomas' College of Engineering & Technology,
 
 ---
 
-## 📊 GitHub Stats
 
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight"/>
-
-</p>
 
 ---
 
@@ -104,17 +89,6 @@ Final Year B.Tech CSE Student | St. Thomas' College of Engineering & Technology,
 
 ---
 
-## 💻 Featured Project
-
-### 📰 NewsLens
-
-A web application that compares multiple news articles on the same topic, helping users understand different perspectives.
-
-**Tech Used**
-
-`HTML` `CSS` `JavaScript`
-
----
 
 <p align="center">
 
